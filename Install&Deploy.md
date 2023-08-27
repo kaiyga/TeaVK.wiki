@@ -4,6 +4,6 @@
 
 To be continued
 
-# Python install (Recomended)
+# Python install
 
 To be continued
