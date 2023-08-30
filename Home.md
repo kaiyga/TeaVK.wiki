@@ -4,4 +4,4 @@
 
 Я предполагаю два метода устоновки.
 
-Чистый **Python-Код** и рекомендованный мною **Docker-Container**, который, как проделает все этапы установки, так и обеспечит стабильную работу бота. 
+Чистый [**Python-Код**](https://github.com/kaiyga/TeaVK/wiki/Install&Deploy#python) и рекомендованный мною [**Docker-Container**](https://github.com/kaiyga/TeaVK/wiki/Install&Deploy#docker--docker-compose-recommended), который, как проделает все этапы установки, так и обеспечит стабильную работу бота. 
